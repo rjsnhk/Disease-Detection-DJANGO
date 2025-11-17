@@ -1,0 +1,4 @@
+Django==3.0.3
+joblib>=1.1.1
+numpy>=1.25
+scikit-learn>=1.2.2
